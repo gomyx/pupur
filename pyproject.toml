@@ -1,0 +1,4 @@
+[project]
+name = "pupur"
+version = "0.1.0"
+description = "pupur - contrast ratio for color values, in Python"
